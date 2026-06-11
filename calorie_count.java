@@ -6,25 +6,25 @@ public class calorie_count {
         String food1,food2;
         int kcal1,kcal2;
 
-        System.out.println("Enter Food 1 : ");
+        System.out.print("Enter Food 1 : ");
         food1 = scanner.nextLine();
 
-        System.out.println("Enter kcal for "+food1);
+        System.out.print("Enter kcal for "+food1+ " : ");
         kcal1 = scanner.nextInt();
 
         scanner.nextLine();
 
-        System.out.println("Enter Food 2 : ");
+        System.out.print("Enter Food 2 : ");
         food2 = scanner.nextLine();
 
-        System.out.println("Enter kcal for food "+food2);
+        System.out.print("Enter kcal for food "+food2+ " : ");
         kcal2 = scanner.nextInt();
 
         System.out.println("1. " + food1 + " = " + kcal1 + " calories ");
         System.out.println("2. " + food2 + " = " + kcal2 + " calories ");
 
         int result = kcal1 + kcal2;
-        System.out.println("Total calories are : " + result);
+        System.out.print("Total calories are : " + result);
 
         scanner.close();
     }
